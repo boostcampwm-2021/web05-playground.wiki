@@ -1,3 +1,8 @@
+# Figma
+<ul>
+<li><a href="https://www.figma.com/file/pNbK85DBrZQhXpv3drkJfj/Untitled?node-id=0%3A1">피그마 바로 가기</li>
+</ul>
+
 # Team Ground Rule
   <ul>
     <li><a href="https://github.com/boostcampwm-2021/web05-playground/wiki/Team-Ground-Rules#1-git-rules">Git Rule</li>
