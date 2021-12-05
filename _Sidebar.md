@@ -41,7 +41,7 @@
 <li><a href="https://github.com/boostcampwm-2021/web05-playground/wiki/11%EC%9B%94-25%EC%9D%BC(%EB%AA%A9)">11월 25일</li>
 <li><a href="https://github.com/boostcampwm-2021/web05-playground/wiki/11%EC%9B%94-30%EC%9D%BC(%ED%99%94)">11월 30일</li>
 <li><a href="https://github.com/boostcampwm-2021/web05-playground/wiki/12%EC%9B%94-1%EC%9D%BC(%EC%88%98)">12월 01일</li>
-<li><a href="https://github.com/boostcampwm-2021/web05-playground/wiki">12월 02일</li>
+<li><a href="https://github.com/boostcampwm-2021/web05-playground/wiki/12%EC%9B%94-2%EC%9D%BC(%EB%AA%A9)">12월 02일</li>
 </ul>
 
 # 🧭 Sprint Plan
